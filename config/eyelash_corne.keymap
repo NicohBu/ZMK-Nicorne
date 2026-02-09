@@ -166,7 +166,7 @@
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <150>;
+            tapping-term-ms = <180>;
             flavor = "hold-preferred";
             hold-while-undecided;
         };
@@ -348,7 +348,7 @@
 
         Pegar {
             bindings = <&kp LC(V)>;
-            key-positions = <23 24 23 22>;
+            key-positions = <23 23 22>;
         };
 
         Copiar_Cortar {
@@ -373,9 +373,9 @@
         Alpha_Ctm {
             display-name = "ROCORN";
             bindings = <
-&kp ESC   &shortcut LC(Y) Y  &kp W              &shortcut LC(F) F   &kp P                &kp G                                      &kp UP                         &kp J                    &kp L                  &tilde_kp I I             &tilde_kp U U           &shortcut ES_AT Q  &kp BACKSPACE
-&kp LWIN  &kp H              &tilde_kp A A      &hrm LGUI R         &shortcut LC(T) T    &shortcut LC(V) V                &kp LEFT  &shortcut END HOME  &kp RIGHT  &shortcut PRINTSCREEN S  &hrm LEFT_ALT N        &tilde_kp E E             &hrm RCTRL D            &tilde_kp O O      &lt 2 ES_STAR
-&kp LALT  &shortcut LC(Z) Z  &shortcut LC(X) X  &kp K               &shortcut LC(C) C    &kp B              &kp C_MUTE              &kp DOWN                       &kp ES_N_TILDE           &shortcut C_AL_MAIL M  &shortcut ES_LT ES_COMMA  &shortcut ES_GT ES_DOT  &kp ES_MINUS       &mo 3
+&kp ESC   &shortcut LC(Y) Y  &kp W              &shortcut LC(F) F   &kp P                &kp G                                      &kp UP                         &kp J                    &kp L                  &tilde_kp I I             &tilde_kp U U           &shortcut ES_AT Q            &kp BACKSPACE
+&kp LWIN  &kp H              &tilde_kp A A      &hrm LGUI R         &shortcut LC(T) T    &shortcut LC(V) V                &kp LEFT  &shortcut END HOME  &kp RIGHT  &shortcut PRINTSCREEN S  &kp N                  &tilde_kp E E             &kp D                   &tilde_kp O O                &lt 2 ES_STAR
+&kp LALT  &shortcut LC(Z) Z  &shortcut LC(X) X  &kp K               &shortcut LC(C) C    &kp B              &kp C_MUTE              &kp DOWN                       &kp ES_N_TILDE           &shortcut C_AL_MAIL M  &shortcut ES_LT ES_COMMA  &shortcut ES_GT ES_DOT  &shortcut ES_COLON ES_MINUS  &mo 3
                                                 &mt_hold LCTRL DEL  &mt_hold LSHIFT TAB  &lt_hold 3 ENTER                                                          &lt 4 SPACE              &mt_hold LSHIFT TAB    &mt_hold RALT DEL
             >;
 
@@ -420,10 +420,10 @@
         Symbol+Number {
             display-name = "SYM_NUM";
             bindings = <
-&trans  &shortcut ES_IEXCL ES_EXCL  &shortcut ES_SQT ES_DQT     &kp ES_HASH                 &kp ES_DLLR                 &kp ES_PRCNT                        &kp C_RW              &kp KP_DIVIDE                &kp ES_N7                &kp ES_N8                 &kp ES_N9  &kp KP_MINUS            &Back_Del
-&trans  &kp ES_AMPS                 &shortcut ES_BSLH ES_SLASH  &shortcut ES_LBRC ES_LPAR   &shortcut ES_RBRC ES_RPAR   &kp ES_EQUAL            &kp C_PREV  &kp C_PP  &kp C_NEXT  &kp KP_MULTIPLY              &kp ES_N4                &kp ES_N5                 &kp ES_N6  &kp KP_PLUS             &kp C_AL_CALC
-&trans  &shortcut ES_DEG ES_PIPE    &shortcut ES_TILDE ES_NOT   &shortcut ES_CARET ES_LBKT  &shortcut ES_GRAVE ES_RBKT  &kp ES_GRAVE  &trans                &kp C_FF              &kp ES_N0                    &kp ES_N1                &kp ES_N2                 &kp ES_N3  &shortcut ES_COLON DOT  &shortcut ES_EQUAL KP_ENTER
-                                                                &trans                      &mt LEFT_SHIFT CAPS         &trans                                                    &shortcut ES_EQUAL KP_ENTER  &shortcut ES_HASH ES_N0  &shortcut ES_PERCENT DOT
+&trans  &shortcut ES_IEXCL ES_EXCL  &shortcut ES_SQT ES_DQT     &kp ES_HASH                 &kp ES_DLLR                 &kp ES_PRCNT                        &kp C_RW              &kp KP_DIVIDE    &kp ES_N7                &kp ES_N8                 &kp ES_N9  &kp KP_MINUS            &Back_Del
+&trans  &kp ES_AMPS                 &shortcut ES_BSLH ES_SLASH  &shortcut ES_LBRC ES_LPAR   &shortcut ES_RBRC ES_RPAR   &kp ES_EQUAL            &kp C_PREV  &kp C_PP  &kp C_NEXT  &kp KP_MULTIPLY  &kp ES_N4                &kp ES_N5                 &kp ES_N6  &kp KP_PLUS             &kp C_AL_CALC
+&trans  &shortcut ES_DEG ES_PIPE    &shortcut ES_TILDE ES_NOT   &shortcut ES_CARET ES_LBKT  &shortcut ES_GRAVE ES_RBKT  &kp ES_GRAVE  &trans                &kp C_FF              &kp ES_N0        &kp ES_N1                &kp ES_N2                 &kp ES_N3  &shortcut ES_COLON DOT  &shortcut ES_SEMICOLON COMMA
+                                                                &trans                      &mt LEFT_SHIFT CAPS         &trans                                                    &trans           &shortcut ES_HASH ES_N0  &shortcut ES_PERCENT DOT
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
