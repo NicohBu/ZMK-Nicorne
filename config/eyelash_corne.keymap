@@ -263,8 +263,9 @@
             #binding-cells = <0>;
             bindings =
                 <&kp N &kp R &kp O &kp S &kp A &kp L &kp E &kp S>,
-                <&macro_wait_time 52>,
-                <&kp RET>;
+                <&macro_wait_time 152>,
+                <&kp RET>,
+                <&macro_wait_time 300>;
 
             label = "NROSALES";
         };
@@ -274,8 +275,9 @@
             #binding-cells = <0>;
             bindings =
                 <&kp M &kp A &kp C &kp R &kp O &kp S &kp A &kp L &kp E &kp S>,
-                <&macro_wait_time 61>,
-                <&kp RET>;
+                <&macro_wait_time 151>,
+                <&kp RET>,
+                <&macro_wait_time 300>;
 
             label = "MACROSALES";
         };
@@ -285,8 +287,9 @@
             #binding-cells = <0>;
             bindings =
                 <&kp J &kp A &kp M &kp A &kp T &kp E &kp U>,
-                <&macro_wait_time 61>,
-                <&kp RET>;
+                <&macro_wait_time 151>,
+                <&kp RET>,
+                <&macro_wait_time 300>;
 
             label = "JAMATEU";
         };
@@ -297,7 +300,8 @@
             bindings =
                 <&kp LS(D) &kp E &kp SPACE &kp A &kp C &kp U &kp E &kp R &kp D &kp O &kp SPACE &kp C &kp O &kp N &kp SPACE &kp V &kp A &kp L &kp O &kp R &kp I &kp Z &kp A &kp C &kp I &kp ES_ACUTE &kp O &kp N &kp DOT>,
                 <&macro_wait_time 61>,
-                <&kp RET>;
+                <&kp LC(RET)>,
+                <&macro_wait_time 300>;
 
             label = "VALORIZACIONOK";
         };
@@ -307,10 +311,11 @@
             #binding-cells = <0>;
             bindings =
                 <&none &kp R &kp E &kp Q &kp U &kp I &kp S &kp I &kp T &kp I &kp O &kp N>,
-                <&macro_wait_time 52>,
+                <&macro_wait_time 152>,
                 <&kp RET>,
-                <&macro_wait_time 61>,
-                <&kp TAB>;
+                <&macro_wait_time 201>,
+                <&kp TAB>,
+                <&macro_wait_time 300>;
 
             label = "REQUISITION";
         };
