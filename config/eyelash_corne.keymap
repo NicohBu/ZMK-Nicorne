@@ -263,7 +263,7 @@
             #binding-cells = <0>;
             bindings =
                 <&kp N &kp R &kp O &kp S &kp A &kp L &kp E>,
-                <&macro_wait_time 152>,
+                <&macro_wait_time 222>,
                 <&kp S &kp RET>;
 
             label = "NROSALES";
@@ -274,7 +274,7 @@
             #binding-cells = <0>;
             bindings =
                 <&kp M &kp A &kp C &kp R &kp O &kp S &kp A &kp L &kp E>,
-                <&macro_wait_time 151>,
+                <&macro_wait_time 222>,
                 <&kp S &kp RET>;
 
             label = "MACROSALES";
@@ -285,7 +285,7 @@
             #binding-cells = <0>;
             bindings =
                 <&kp J &kp A &kp M &kp A &kp T &kp E>,
-                <&macro_wait_time 151>,
+                <&macro_wait_time 222>,
                 <&kp U &kp RET>;
 
             label = "JAMATEU";
