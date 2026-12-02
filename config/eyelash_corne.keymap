@@ -257,6 +257,63 @@
             bindings = <&kp ES_LPAR &kp ES_RPAR &kp LEFT>;
             label = "PARENTESIS";
         };
+
+        nrosales: nrosales {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp N &kp R &kp O &kp S &kp A &kp L &kp E &kp S>,
+                <&macro_wait_time 52>,
+                <&kp RET>;
+
+            label = "NROSALES";
+        };
+
+        macrosales: macrosales {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp M &kp A &kp C &kp R &kp O &kp S &kp A &kp L &kp E &kp S>,
+                <&macro_wait_time 61>,
+                <&kp RET>;
+
+            label = "MACROSALES";
+        };
+
+        jamateu: jamateu {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp J &kp A &kp M &kp A &kp T &kp E &kp U>,
+                <&macro_wait_time 61>,
+                <&kp RET>;
+
+            label = "JAMATEU";
+        };
+
+        valorizacionOK: valorizacionOK {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp LS(D) &kp E &kp SPACE &kp A &kp C &kp U &kp E &kp R &kp D &kp O &kp SPACE &kp C &kp O &kp N &kp SPACE &kp V &kp A &kp L &kp O &kp R &kp I &kp Z &kp A &kp C &kp I &kp LBRC &kp O &kp N &kp DOT>,
+                <&macro_wait_time 61>,
+                <&kp RET>;
+
+            label = "VALORIZACIONOK";
+        };
+
+        Requisition: Requisition {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&none &kp R &kp E &kp Q &kp U &kp I &kp S &kp I &kp T &kp I &kp O &kp N>,
+                <&macro_wait_time 52>,
+                <&kp RET>,
+                <&macro_wait_time 61>,
+                <&kp TAB>;
+
+            label = "REQUISITION";
+        };
     };
 
     combos {
@@ -353,7 +410,7 @@
 
         Copiar_Cortar {
             bindings = <&shortcut LC(X) LC(C)>;
-            key-positions = <36 37 38>;
+            key-positions = <36 37>;
         };
 
         R_BSPC {
@@ -373,9 +430,9 @@
         Alpha_Ctm {
             display-name = "ROCORN";
             bindings = <
-&kp ESC   &shortcut LC(Y) Y  &kp W              &shortcut LC(F) F   &kp P                &kp G                                      &kp UP                         &kp J                    &kp L                  &tilde_kp I I             &tilde_kp U U           &shortcut ES_AT Q            &kp BACKSPACE
-&kp LWIN  &kp H              &tilde_kp A A      &hrm LGUI R         &shortcut LC(T) T    &shortcut LC(V) V                &kp LEFT  &shortcut END HOME  &kp RIGHT  &shortcut PRINTSCREEN S  &kp N                  &tilde_kp E E             &kp D                   &tilde_kp O O                &lt 2 ES_STAR
-&kp LALT  &shortcut LC(Z) Z  &shortcut LC(X) X  &kp K               &shortcut LC(C) C    &kp B              &kp C_MUTE              &kp DOWN                       &kp ES_N_TILDE           &shortcut C_AL_MAIL M  &shortcut ES_LT ES_COMMA  &shortcut ES_GT ES_DOT  &shortcut ES_COLON ES_MINUS  &mo 3
+&kp ESC   &shortcut LC(Y) Y  &kp W              &shortcut LC(F) F   &kp P                &kp G                                      &nrosales                      &kp J                    &kp L                  &tilde_kp I I             &tilde_kp U U           &shortcut ES_AT Q            &kp BACKSPACE
+&kp LWIN  &kp H              &tilde_kp A A      &hrm LGUI R         &shortcut LC(T) T    &shortcut LC(V) V                &jamateu  &Requisition  &valorizacionOK  &shortcut PRINTSCREEN S  &kp N                  &tilde_kp E E             &kp D                   &tilde_kp O O                &lt 2 ES_STAR
+&kp LALT  &shortcut LC(Z) Z  &shortcut LC(X) X  &kp K               &shortcut LC(C) C    &kp B              &kp C_MUTE              &macrosales                    &kp ES_N_TILDE           &shortcut C_AL_MAIL M  &shortcut ES_LT ES_COMMA  &shortcut ES_GT ES_DOT  &shortcut ES_COLON ES_MINUS  &mo 3
                                                 &mt_hold LCTRL DEL  &mt_hold LSHIFT TAB  &lt_hold 3 ENTER                                                          &lt 6 SPACE              &mt_hold LSHIFT TAB    &mt_hold RALT DEL
             >;
 
@@ -417,7 +474,7 @@
             sensor-bindings = <&hue_encoder>;
         };
 
-        Symbol+Number {
+        Symbol+Number_Old {
             display-name = "SYM_NUM";
             bindings = <
 &trans  &shortcut ES_IEXCL ES_EXCL  &shortcut ES_SQT ES_DQT     &kp ES_HASH                 &kp ES_DLLR                 &kp ES_PRCNT                        &kp C_RW              &kp KP_DIVIDE    &kp ES_N7                &kp ES_N8                 &kp ES_N9  &kp KP_MINUS            &Back_Del
@@ -441,7 +498,7 @@
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
-        layer_6 {
+        Symbol+Number {
             display-name = "SYM_NUM";
             bindings = <
 &trans  &shortcut ES_IEXCL ES_EXCL  &shortcut ES_SQT ES_DQT     &kp ES_HASH                 &kp ES_DLLR                 &kp ES_PRCNT                        &kp C_RW              &shortcut KP_MINUS KP_PLUS       &kp ES_N7                &kp ES_N8                 &kp ES_N9  &shortcut KP_PLUS KP_MINUS       &Back_Del
@@ -451,6 +508,15 @@
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+        };
+
+        Blanc {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans                    &trans          &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans            &trans          &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans                                    &trans  &trans  &trans
+            >;
         };
     };
 };
