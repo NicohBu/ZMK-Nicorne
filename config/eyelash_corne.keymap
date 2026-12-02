@@ -264,7 +264,7 @@
             bindings =
                 <&kp N &kp R &kp O &kp S &kp A &kp L &kp E>,
                 <&macro_wait_time 221>,
-                <&kp S &kp TAB>;
+                <&kp S>;
 
             label = "NROSALES";
         };
@@ -275,7 +275,7 @@
             bindings =
                 <&kp M &kp A &kp C &kp R &kp O &kp S &kp A &kp L &kp E>,
                 <&macro_wait_time 222>,
-                <&kp S &kp TAB>;
+                <&kp S>;
 
             label = "MACROSALES";
         };
@@ -286,7 +286,7 @@
             bindings =
                 <&kp J &kp A &kp M &kp A &kp T &kp E>,
                 <&macro_wait_time 222>,
-                <&kp U &kp TAB>;
+                <&kp U>;
 
             label = "JAMATEU";
         };
