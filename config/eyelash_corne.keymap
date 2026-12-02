@@ -263,7 +263,7 @@
             #binding-cells = <0>;
             bindings =
                 <&kp N &kp R &kp O &kp S &kp A &kp L &kp E>,
-                <&macro_wait_time 222>,
+                <&macro_wait_time 221>,
                 <&kp S &kp RET>;
 
             label = "NROSALES";
