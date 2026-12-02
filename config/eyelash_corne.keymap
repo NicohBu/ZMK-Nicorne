@@ -295,7 +295,7 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
-                <&kp LS(D) &kp E &kp SPACE &kp A &kp C &kp U &kp E &kp R &kp D &kp O &kp SPACE &kp C &kp O &kp N &kp SPACE &kp V &kp A &kp L &kp O &kp R &kp I &kp Z &kp A &kp C &kp I &kp LBRC &kp O &kp N &kp DOT>,
+                <&kp LS(D) &kp E &kp SPACE &kp A &kp C &kp U &kp E &kp R &kp D &kp O &kp SPACE &kp C &kp O &kp N &kp SPACE &kp V &kp A &kp L &kp O &kp R &kp I &kp Z &kp A &kp C &kp I &kp ES_ACUTE &kp O &kp N &kp DOT>,
                 <&macro_wait_time 61>,
                 <&kp RET>;
 
