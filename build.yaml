@@ -24,4 +24,4 @@ include:
   - board: eyelash_corne_left
     shield: settings_reset
     artifact-name: settings_reset
-    #snippet: zmk-usb-logging
+    snippet: snippet: nrf52840-nosd #zmk-usb-logging
