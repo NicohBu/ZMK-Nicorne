@@ -108,6 +108,7 @@
 
         as_ht: autoshift {
             compatible = "zmk,behavior-hold-tap";
+            display-name = "Autoshift";
             bindings = <&shift>, <&kp>;
 
             #binding-cells = <2>;
@@ -117,6 +118,7 @@
 
         hrm: home_row {
             compatible = "zmk,behavior-hold-tap";
+            display-name = "HomeRow";
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
@@ -126,6 +128,7 @@
 
         shortcut: shortcut {
             compatible = "zmk,behavior-hold-tap";
+            display-name = "Atajo";
             bindings = <&oneshot>, <&kp>;
 
             #binding-cells = <2>;
@@ -135,6 +138,7 @@
 
         lt_hold: lt_hold {
             compatible = "zmk,behavior-hold-tap";
+            display-name = "LT";
             bindings = <&mo>, <&kp>;
 
             #binding-cells = <2>;
@@ -144,6 +148,7 @@
 
         tilde_kp: tilde_kp {
             compatible = "zmk,behavior-hold-tap";
+            display-name = "Tilde";
             bindings = <&tilde>, <&kp>;
 
             #binding-cells = <2>;
@@ -158,6 +163,7 @@
 
         kp_bt: kp_bt {
             compatible = "zmk,behavior-hold-tap";
+            display-name = "BT";
             bindings = <&bt_sel>, <&kp>;
 
             #binding-cells = <2>;
@@ -183,6 +189,7 @@
 
         mt_hold: mt_hold {
             compatible = "zmk,behavior-hold-tap";
+            display-name = "MT";
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
