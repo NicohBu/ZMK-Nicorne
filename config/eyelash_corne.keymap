@@ -152,8 +152,13 @@
             bindings = <&tilde>, <&kp>;
 
             #binding-cells = <2>;
-            flavor = "tap-preferred";
-            tapping-term-ms = <350>;
+            // Balanced (antes tap-preferred/350ms): si otra tecla se pulsa y
+            // se suelta mientras la vocal sigue mantenida, el tilde se
+            // resuelve en ese momento y no espera al termino completo, asi
+            // no llega tarde ni se mezcla con la letra siguiente en
+            // fast rollover. Soltar la vocal = letra sin tilde.
+            flavor = "balanced";
+            tapping-term-ms = <225>;
             label = "TILDE_KP";
         };
 
