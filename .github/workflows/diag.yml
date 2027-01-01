@@ -1,0 +1,65 @@
+name: Diag West Build (TEMP)
+on:
+  push:
+    branches:
+      - update/dya-zmk-4.1
+    paths:
+      - ".github/workflows/diag.yml"
+  workflow_dispatch:
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    container:
+      image: zmkfirmware/zmk-build-arm:stable
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: West build (capture output)
+        shell: bash
+        run: |
+          set +e
+          if [ -e zephyr/module.yml ]; then
+            export ZMK_LOAD_ARG=" -DZMK_EXTRA_MODULES='${GITHUB_WORKSPACE}'"
+            BASE_DIR="${TMPDIR:-/tmp}/zmk-config"
+            mkdir -p "$BASE_DIR/config"
+            cp -R config/* "$BASE_DIR/config/"
+          else
+            BASE_DIR="$GITHUB_WORKSPACE"
+          fi
+          echo "BASE_DIR=$BASE_DIR" >> $GITHUB_ENV
+          cd "$BASE_DIR"
+          west init -l "$BASE_DIR/config"
+          west update --fetch-opt=--filter=tree:0
+          west zephyr-export
+          BUILD_DIR=$(mktemp -d)
+          echo "BUILD_DIR=$BUILD_DIR" >> $GITHUB_ENV
+          west build -s zmk/app -d "$BUILD_DIR" -b "nice_nano//zmk" -S "studio-rpc-usb-uart" -- -DZMK_CONFIG="$BASE_DIR/config" -DSHIELD="eyelash_corne_left nice_view" $ZMK_LOAD_ARG -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n 2>&1 | tee /tmp/west.log
+          echo "WEST_EXIT=${PIPESTATUS[0]}"
+      - name: Publish error lines as annotations
+        if: always()
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, re
+          files = ["/tmp/west.log"]
+          bd = os.environ.get("BUILD_DIR", "")
+          if bd:
+              files.append(os.path.join(bd, "CMakeFiles/CMakeError.log"))
+          pat = re.compile(r"(error|devicetree|edtlib|undefined|not found|no such|CMake Error|Kconfig.*rror|fatal)", re.I)
+          hits = []
+          total = 0
+          for f in files:
+              try:
+                  lines = open(f, errors="ignore").read().splitlines()
+              except Exception:
+                  continue
+              total += len(lines)
+              for l in lines:
+                  if pat.search(l):
+                      hits.append(l.strip())
+          for h in hits[:45]:
+              msg = h[:230].replace("%", "%25").replace("\r", " ")
+              print(f"::error title=DiagWest::{msg}")
+          print(f"::error title=DiagSummary::hits={len(hits)} total_lines={total}")
+          PY
