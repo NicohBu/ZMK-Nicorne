@@ -104,12 +104,10 @@
             #sensor-binding-cells = <0>;
             bindings = <&msc SCRL_RIGHT>, <&msc SCRL_LEFT>;
 
-            label = "Scroll";
         };
 
         as_ht: autoshift {
             compatible = "zmk,behavior-hold-tap";
-            label = "AUTOSHIFT_HOLD_TAP";
             bindings = <&shift>, <&kp>;
 
             #binding-cells = <2>;
@@ -119,7 +117,6 @@
 
         hrm: home_row {
             compatible = "zmk,behavior-hold-tap";
-            label = "home_row";
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
@@ -134,12 +131,10 @@
             #binding-cells = <2>;
             flavor = "tap-preferred";
             tapping-term-ms = <350>;
-            label = "Oneshot shortcut";
         };
 
         lt_hold: lt_hold {
             compatible = "zmk,behavior-hold-tap";
-            label = "&mo(hold)";
             bindings = <&mo>, <&kp>;
 
             #binding-cells = <2>;
@@ -159,12 +154,10 @@
             // fast rollover. Soltar la vocal = letra sin tilde.
             flavor = "balanced";
             tapping-term-ms = <225>;
-            label = "TILDE_KP";
         };
 
         kp_bt: kp_bt {
             compatible = "zmk,behavior-hold-tap";
-            label = "KP_BT";
             bindings = <&bt_sel>, <&kp>;
 
             #binding-cells = <2>;
@@ -174,7 +167,6 @@
 
         Back_Del: Back_Del {
             compatible = "zmk,behavior-mod-morph";
-            label = "BACK_DEL";
             bindings = <&kp BACKSPACE>, <&kp DEL>;
 
             #binding-cells = <0>;
@@ -183,7 +175,6 @@
 
         tilde_dieresis: tilde_dieresis {
             compatible = "zmk,behavior-mod-morph";
-            label = "TILDE_DIERESIS";
             bindings = <&kp ES_ACUTE>, <&kp ES_UMLAUT>;
 
             #binding-cells = <0>;
@@ -192,7 +183,6 @@
 
         mt_hold: mt_hold {
             compatible = "zmk,behavior-hold-tap";
-            label = "MT_HOLD";
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
@@ -214,7 +204,6 @@
                 <&macro_release>,
                 <&kp LSHFT>;
 
-            label = "SHIFT";
         };
 
         as: as {
@@ -227,7 +216,6 @@
                 <&macro_release>,
                 <&macro_param_1to1 &macro_param_1to2 &as_ht MACRO_PLACEHOLDER MACRO_PLACEHOLDER>;
 
-            label = "AS";
         };
 
         oneshot: one_shot {
@@ -240,7 +228,6 @@
                 <&rgb_ug RGB_EFR &rgb_ug RGB_TOG>,
                 <&macro_release>;
 
-            label = "one_shot";
         };
 
         tilde: tilde_a {
@@ -252,14 +239,12 @@
                 <&macro_tap>,
                 <&macro_param_1to1 &kp MACRO_PLACEHOLDER>;
 
-            label = "TILDE_A";
         };
 
         bt_sel: bt_sel {
             compatible = "zmk,behavior-macro-one-param";
             #binding-cells = <1>;
             bindings = <&macro_param_1to2 &bt BT_SEL MACRO_PLACEHOLDER>;
-            label = "BT_SEL";
         };
 
         layer_mod: layer_mod {
@@ -278,14 +263,12 @@
                 <&macro_release>,
                 <&kp MACRO_PLACEHOLDER>;
 
-            label = "LAYER_MOD";
         };
 
         Parentesis: Parentesis {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp ES_LPAR &kp ES_RPAR &kp LEFT>;
-            label = "PARENTESIS";
         };
 
         nrosales: nrosales {
@@ -296,7 +279,6 @@
                 <&macro_wait_time 221>,
                 <&kp S>;
 
-            label = "NROSALES";
         };
 
         macrosales: macrosales {
@@ -307,7 +289,6 @@
                 <&macro_wait_time 222>,
                 <&kp S>;
 
-            label = "MACROSALES";
         };
 
         jamateu: jamateu {
@@ -318,7 +299,6 @@
                 <&macro_wait_time 222>,
                 <&kp U>;
 
-            label = "JAMATEU";
         };
 
         valorizacionOK: valorizacionOK {
@@ -329,7 +309,6 @@
                 <&macro_wait_time 61>,
                 <&kp LC(RET)>;
 
-            label = "VALORIZACIONOK";
         };
 
         Requisition: Requisition {
@@ -340,7 +319,6 @@
                 <&macro_wait_time 222>,
                 <&kp N &kp RET &kp TAB>;
 
-            label = "REQUISITION";
         };
     };
 
@@ -465,7 +443,6 @@
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
-            label = "ROCORN";
         };
 
         QWERTY {
