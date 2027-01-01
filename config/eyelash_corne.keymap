@@ -340,10 +340,9 @@
             layers = <0 1>;
         };
 
-        Toggle_SYM_NUM {
-            bindings = <&tog 4>;
-            key-positions = <>;
-        };
+        // Toggle_SYM_NUM eliminado: tenia key-positions vacio (nunca podia
+        // dispararse) y keymap-drawer abortaba al parsearlo. MO_SYM_NUM ya
+        // cubre el acceso momentaneo a la capa SYM_NUM (capa 4).
 
         MO_SYM_NUM {
             bindings = <&mo 4>;
