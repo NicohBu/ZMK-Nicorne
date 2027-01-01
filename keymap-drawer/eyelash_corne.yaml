@@ -7,7 +7,7 @@ layers:
   - {t: F, h: '$$mdi:magnify$$'}
   - P
   - G
-  - $$mdi:arrow-up-bold$$
+  - '&nrosales'
   - J
   - L
   - {t: I, h: Í}
@@ -20,13 +20,13 @@ layers:
   - {t: R, h: '$$mdi:microsoft-windows$$'}
   - {t: T, h: '$$mdi:tab-plus$$'}
   - {t: V, h: '$$mdi:content-paste$$'}
-  - $$mdi:arrow-left-bold$$
-  - {t: '$$mdi:ray-end-arrow$$', h: '$$mdi:ray-start-arrow$$'}
-  - $$mdi:arrow-right-bold$$
-  - {t: S, h: '$$mdi:camera-outline$$'}
-  - {t: N, h: '$$mdi:apple-keyboard-option$$'}
+  - '&jamateu'
+  - '&Requisition'
+  - '&valorizacionOK'
+  - {t: S, h: '&oneshot PRINTSCREEN'}
+  - N
   - {t: E, h: É}
-  - {t: D, h: '$$mdi:apple-keyboard-control$$'}
+  - D
   - {t: O, h: Ó}
   - {t: '*', h: '$$mdi:mouse-scroll-wheel$$'}
   - $$mdi:apple-keyboard-option$$
@@ -35,20 +35,20 @@ layers:
   - K
   - {t: C, h: '$$mdi:content-copy$$'}
   - B
-  - $$mdi:apple-keyboard-caps$$
-  - $$mdi:arrow-down-bold$$
+  - $$mdi:volume-off$$
+  - '&macrosales'
   - Ñ
   - {t: M, h: '$$mdi:email-outline$$'}
   - {t: ',', h: <, s: ;}
   - {t: ., h: '>', s: ':'}
-  - {t: '-', s: _}
+  - {t: '-', h: ':', s: _}
   - Fn
   - {t: '$$mdi:backspace-reverse-outline$$', h: '$$mdi:apple-keyboard-control$$'}
   - {t: '$$mdi:keyboard-tab$$', h: '$$mdi:apple-keyboard-shift$$'}
   - {t: '$$mdi:keyboard-return$$', h: Fn}
-  - {t: '$$mdi:keyboard-space$$', h: '$$mdi:numeric$$'}
+  - {t: '$$mdi:keyboard-space$$', h: SYM_NUM}
   - {t: '$$mdi:keyboard-tab$$', h: '$$mdi:apple-keyboard-shift$$'}
-  - {t: '$$mdi:backspace-reverse-outline$$', h: '$$mdi:apple-keyboard-control$$'}
+  - {t: '$$mdi:backspace-reverse-outline$$', h: '$$mdi:apple-keyboard-option$$'}
   QWERTY:
   - {t: ▽, type: trans}
   - {t: Q, h: '@'}
@@ -133,7 +133,7 @@ layers:
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - F23
   - F24
-  - {t: ▽, type: trans}
+  - $$mdi:volume-off$$
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - $$mdi:volume-low$$
   - $$mdi:skip-previous$$
@@ -145,7 +145,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: '$$mdi:cursor-default-click-outline$$', s: '2'}
   - {t: '$$mdi:cursor-default-click-outline$$', s: '1'}
-  - {t: '$$mdi:cursor-default-click-outline$$', s: '3'}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Fn:
   - $$mdi:menu$$
@@ -204,11 +204,11 @@ layers:
   - $
   - '%'
   - $$mdi:rewind$$
-  - /
+  - {t: +, h: '-'}
   - {t: '7', s: /}
   - {t: '8', s: (}
   - {t: '9', s: )}
-  - '-'
+  - {t: '-', h: +}
   - {t: '$$mdi:backspace$$', s: '$$mdi:backspace-reverse-outline$$'}
   - {t: ▽, type: trans}
   - '&'
@@ -219,38 +219,134 @@ layers:
   - $$mdi:skip-previous$$
   - $$mdi:play-pause$$
   - $$mdi:skip-next$$
-  - '*'
+  - {t: '*', h: /}
   - {t: '4', s: $}
   - {t: '5', s: '%'}
   - {t: '6', s: '&'}
-  - +
+  - {t: /, h: '*'}
   - $$mdi:calculator$$
   - {t: ▽, type: trans}
   - {t: '|', h: °}
   - {t: ¬, h: '~'}
   - {t: '[', h: ^}
   - {t: ']', h: '`'}
-  - {t: '?', h: ¿}
+  - {t: '`', s: '~'}
   - {t: ▽, type: trans}
   - $$mdi:fast-forward$$
   - {t: '0', s: '='}
   - {t: '1', s: '!'}
   - {t: '2', s: '"'}
   - {t: '3', s: '#'}
-  - {t: ., h: ':'}
-  - {t: '$$mdi:keyboard-return$$', h: '='}
+  - {t: ., h: ':', s: ':'}
+  - {t: ',', h: '&oneshot ES_SEMICOLON', s: ;}
   - {t: ▽, type: trans}
   - {t: '$$mdi:apple-keyboard-caps$$', h: '$$mdi:apple-keyboard-shift$$'}
   - {t: ▽, type: trans}
-  - {t: '$$mdi:keyboard-return$$', h: '='}
+  - {type: held}
   - {t: '0', h: '#', s: '='}
   - {t: ., h: '%', s: ':'}
+  SYM_NUM_ALT:
+  - {t: ▽, type: trans}
+  - {t: '!', h: ¡}
+  - {t: '"', h: ''''}
+  - '#'
+  - $
+  - '%'
+  - $$mdi:rewind$$
+  - {t: '7', s: /}
+  - {t: '8', s: (}
+  - {t: '9', s: )}
+  - '-'
+  - +
+  - {t: '$$mdi:backspace$$', s: '$$mdi:backspace-reverse-outline$$'}
+  - {t: ▽, type: trans}
+  - '&'
+  - {t: /, h: \}
+  - {t: (, h: '{'}
+  - {t: ), h: '}'}
+  - '='
+  - $$mdi:skip-previous$$
+  - $$mdi:play-pause$$
+  - $$mdi:skip-next$$
+  - {t: '4', s: $}
+  - {t: '5', s: '%'}
+  - {t: '6', s: '&'}
+  - /
+  - KP ASTERISK
+  - $$mdi:calculator$$
+  - {t: ▽, type: trans}
+  - {t: '|', h: °}
+  - {t: ¬, h: '~'}
+  - {t: '[', h: ^}
+  - {t: ']', h: '`'}
+  - {t: '`', s: '~'}
+  - {t: ▽, type: trans}
+  - $$mdi:fast-forward$$
+  - {t: '1', s: '!'}
+  - {t: '2', s: '"'}
+  - {t: '3', s: '#'}
+  - {t: '0', s: '='}
+  - {t: ., h: ':', s: ':'}
+  - {t: ',', h: '&oneshot ES_SEMICOLON', s: ;}
+  - {t: ▽, type: trans}
+  - {t: '$$mdi:apple-keyboard-caps$$', h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '0', h: '#', s: '='}
+  - {t: ., h: '%', s: ':'}
+  Blanc:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
 combos:
-- p: [13, 0]
+- p: [13, 0, 12, 27]
   k: $$mdi:keyboard-close$$
   l: [ROCORN, QWERTY]
-- p: [27, 12]
-  k: $$mdi:numeric$$
 - p: [33, 32]
   k: $$mdi:numeric$$
 - p: [43, 46]
@@ -265,7 +361,7 @@ combos:
   k: {t: '$$mdi:keyboard-return$$', type: enter}
 - p: [5, 4]
   k: {t: '$$mdi:backspace$$', type: backspace}
-- p: [7, 8]
+- p: [7, 8, 9]
   k: $$mdi:keyboard-esc$$
 - p: [36, 23]
   k: {t: ), h: (}
@@ -281,9 +377,11 @@ combos:
   d: true
 - p: [42, 28]
   k: {t: FN, h: +MOD}
-- p: [22, 23]
+- p: [23, 23, 22]
   k: LC(V)
 - p: [36, 37]
   k: {t: LC(C), h: '$$mdi:content-cut$$'}
 - p: [12, 11]
   k: {t: '$$mdi:backspace$$', type: backspace}
+- p: [9, 10, 8]
+  k: '&Parentesis'
